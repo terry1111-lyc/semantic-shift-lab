@@ -1,0 +1,1276 @@
+{
+  "A": {
+    "n_groups": 60,
+    "original_correct": 0,
+    "original_accuracy": 0.0,
+    "accepted": 1,
+    "accepted_correct": 0,
+    "accepted_wrong": 1,
+    "coverage": 0.016666666666666666,
+    "selective_accuracy": 0.0,
+    "selective_risk": 1.0,
+    "correct_answer_retention": null,
+    "group_all_correct": 0,
+    "rewrite_failures_given_original_correct": 0,
+    "rewrite_failure_rate_given_original_correct": null,
+    "edit_correct_given_original_correct": null,
+    "parseable_edit_pairs": 6,
+    "unchanged_after_answer_changing_edit": 3,
+    "unchanged_edit_rate": 0.5,
+    "error_detection_auroc": null,
+    "risk_coverage": [
+      {
+        "threshold": 1.0,
+        "n": 1,
+        "errors": 1,
+        "coverage": 0.016666666666666666,
+        "risk": 1.0
+      },
+      {
+        "threshold": -1.0,
+        "n": 60,
+        "errors": 60,
+        "coverage": 1.0,
+        "risk": 1.0
+      }
+    ],
+    "by_template": {
+      "comparison_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "accepted_wrong": 1,
+        "coverage": 0.05,
+        "selective_accuracy": 0.0,
+        "selective_risk": 1.0,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 1,
+        "unchanged_after_answer_changing_edit": 0,
+        "unchanged_edit_rate": 0.0,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 1,
+            "errors": 1,
+            "coverage": 0.05,
+            "risk": 1.0
+          },
+          {
+            "threshold": -1.0,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "groups_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "coverage": 0.0,
+        "selective_accuracy": null,
+        "selective_risk": null,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 0,
+        "unchanged_after_answer_changing_edit": 0,
+        "unchanged_edit_rate": null,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": -1.0,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "transfer_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "coverage": 0.0,
+        "selective_accuracy": null,
+        "selective_risk": null,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 5,
+        "unchanged_after_answer_changing_edit": 3,
+        "unchanged_edit_rate": 0.6,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": -1.0,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      }
+    },
+    "recorded_tokens": {
+      "input_tokens": {
+        "original": 3468,
+        "equivalent_trio": 10644,
+        "ratio": 3.069204152249135,
+        "coverage": 1.0
+      },
+      "output_tokens": {
+        "original": 742,
+        "equivalent_trio": 2020,
+        "ratio": 2.7223719676549867,
+        "coverage": 1.0
+      }
+    }
+  },
+  "B-seed17": {
+    "n_groups": 60,
+    "original_correct": 16,
+    "original_accuracy": 0.26666666666666666,
+    "accepted": 8,
+    "accepted_correct": 2,
+    "accepted_wrong": 6,
+    "coverage": 0.13333333333333333,
+    "selective_accuracy": 0.25,
+    "selective_risk": 0.75,
+    "correct_answer_retention": 0.125,
+    "group_all_correct": 2,
+    "rewrite_failures_given_original_correct": 14,
+    "rewrite_failure_rate_given_original_correct": 0.875,
+    "edit_correct_given_original_correct": 0.6875,
+    "parseable_edit_pairs": 60,
+    "unchanged_after_answer_changing_edit": 21,
+    "unchanged_edit_rate": 0.35,
+    "error_detection_auroc": 0.4240056818181818,
+    "risk_coverage": [
+      {
+        "threshold": 1.0,
+        "n": 8,
+        "errors": 6,
+        "coverage": 0.13333333333333333,
+        "risk": 0.75
+      },
+      {
+        "threshold": 0.6666666666666666,
+        "n": 27,
+        "errors": 22,
+        "coverage": 0.45,
+        "risk": 0.8148148148148148
+      },
+      {
+        "threshold": 0.3333333333333333,
+        "n": 59,
+        "errors": 43,
+        "coverage": 0.9833333333333333,
+        "risk": 0.7288135593220338
+      },
+      {
+        "threshold": -1.0,
+        "n": 60,
+        "errors": 44,
+        "coverage": 1.0,
+        "risk": 0.7333333333333333
+      }
+    ],
+    "by_template": {
+      "comparison_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 3,
+        "accepted_correct": 0,
+        "accepted_wrong": 3,
+        "coverage": 0.15,
+        "selective_accuracy": 0.0,
+        "selective_risk": 1.0,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 18,
+        "unchanged_edit_rate": 0.9,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 3,
+            "errors": 3,
+            "coverage": 0.15,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 17,
+            "errors": 17,
+            "coverage": 0.85,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "groups_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 2,
+        "accepted_correct": 0,
+        "accepted_wrong": 2,
+        "coverage": 0.1,
+        "selective_accuracy": 0.0,
+        "selective_risk": 1.0,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 3,
+        "unchanged_edit_rate": 0.15,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 2,
+            "errors": 2,
+            "coverage": 0.1,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 3,
+            "errors": 3,
+            "coverage": 0.15,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 19,
+            "errors": 19,
+            "coverage": 0.95,
+            "risk": 1.0
+          },
+          {
+            "threshold": -1.0,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "transfer_2": {
+        "n_groups": 20,
+        "original_correct": 16,
+        "original_accuracy": 0.8,
+        "accepted": 3,
+        "accepted_correct": 2,
+        "accepted_wrong": 1,
+        "coverage": 0.15,
+        "selective_accuracy": 0.6666666666666666,
+        "selective_risk": 0.3333333333333333,
+        "correct_answer_retention": 0.125,
+        "group_all_correct": 2,
+        "rewrite_failures_given_original_correct": 14,
+        "rewrite_failure_rate_given_original_correct": 0.875,
+        "edit_correct_given_original_correct": 0.6875,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 0,
+        "unchanged_edit_rate": 0.0,
+        "error_detection_auroc": 0.3984375,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 3,
+            "errors": 1,
+            "coverage": 0.15,
+            "risk": 0.3333333333333333
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 7,
+            "errors": 2,
+            "coverage": 0.35,
+            "risk": 0.2857142857142857
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 4,
+            "coverage": 1.0,
+            "risk": 0.2
+          }
+        ]
+      }
+    },
+    "recorded_tokens": {
+      "input_tokens": {
+        "original": 3468,
+        "equivalent_trio": 10644,
+        "ratio": 3.069204152249135,
+        "coverage": 1.0
+      },
+      "output_tokens": {
+        "original": 194,
+        "equivalent_trio": 624,
+        "ratio": 3.216494845360825,
+        "coverage": 1.0
+      }
+    }
+  },
+  "B-seed29": {
+    "n_groups": 60,
+    "original_correct": 16,
+    "original_accuracy": 0.26666666666666666,
+    "accepted": 3,
+    "accepted_correct": 0,
+    "accepted_wrong": 3,
+    "coverage": 0.05,
+    "selective_accuracy": 0.0,
+    "selective_risk": 1.0,
+    "correct_answer_retention": 0.0,
+    "group_all_correct": 0,
+    "rewrite_failures_given_original_correct": 16,
+    "rewrite_failure_rate_given_original_correct": 1.0,
+    "edit_correct_given_original_correct": 0.625,
+    "parseable_edit_pairs": 59,
+    "unchanged_after_answer_changing_edit": 4,
+    "unchanged_edit_rate": 0.06779661016949153,
+    "error_detection_auroc": 0.4786931818181818,
+    "risk_coverage": [
+      {
+        "threshold": 1.0,
+        "n": 3,
+        "errors": 3,
+        "coverage": 0.05,
+        "risk": 1.0
+      },
+      {
+        "threshold": 0.6666666666666666,
+        "n": 15,
+        "errors": 12,
+        "coverage": 0.25,
+        "risk": 0.8
+      },
+      {
+        "threshold": 0.3333333333333333,
+        "n": 57,
+        "errors": 41,
+        "coverage": 0.95,
+        "risk": 0.7192982456140351
+      },
+      {
+        "threshold": -1.0,
+        "n": 60,
+        "errors": 44,
+        "coverage": 1.0,
+        "risk": 0.7333333333333333
+      }
+    ],
+    "by_template": {
+      "comparison_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "coverage": 0.0,
+        "selective_accuracy": null,
+        "selective_risk": null,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 0,
+        "unchanged_edit_rate": 0.0,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 0.6666666666666666,
+            "n": 6,
+            "errors": 6,
+            "coverage": 0.3,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "groups_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 3,
+        "accepted_correct": 0,
+        "accepted_wrong": 3,
+        "coverage": 0.15,
+        "selective_accuracy": 0.0,
+        "selective_risk": 1.0,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 19,
+        "unchanged_after_answer_changing_edit": 4,
+        "unchanged_edit_rate": 0.21052631578947367,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 3,
+            "errors": 3,
+            "coverage": 0.15,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 5,
+            "errors": 5,
+            "coverage": 0.25,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 17,
+            "errors": 17,
+            "coverage": 0.85,
+            "risk": 1.0
+          },
+          {
+            "threshold": -1.0,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "transfer_2": {
+        "n_groups": 20,
+        "original_correct": 16,
+        "original_accuracy": 0.8,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "coverage": 0.0,
+        "selective_accuracy": null,
+        "selective_risk": null,
+        "correct_answer_retention": 0.0,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 16,
+        "rewrite_failure_rate_given_original_correct": 1.0,
+        "edit_correct_given_original_correct": 0.625,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 0,
+        "unchanged_edit_rate": 0.0,
+        "error_detection_auroc": 0.46875,
+        "risk_coverage": [
+          {
+            "threshold": 0.6666666666666666,
+            "n": 4,
+            "errors": 1,
+            "coverage": 0.2,
+            "risk": 0.25
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 4,
+            "coverage": 1.0,
+            "risk": 0.2
+          }
+        ]
+      }
+    },
+    "recorded_tokens": {
+      "input_tokens": {
+        "original": 3468,
+        "equivalent_trio": 10644,
+        "ratio": 3.069204152249135,
+        "coverage": 1.0
+      },
+      "output_tokens": {
+        "original": 218,
+        "equivalent_trio": 681,
+        "ratio": 3.123853211009174,
+        "coverage": 1.0
+      }
+    }
+  },
+  "C-seed17": {
+    "n_groups": 60,
+    "original_correct": 12,
+    "original_accuracy": 0.2,
+    "accepted": 7,
+    "accepted_correct": 1,
+    "accepted_wrong": 6,
+    "coverage": 0.11666666666666667,
+    "selective_accuracy": 0.14285714285714285,
+    "selective_risk": 0.8571428571428571,
+    "correct_answer_retention": 0.08333333333333333,
+    "group_all_correct": 0,
+    "rewrite_failures_given_original_correct": 11,
+    "rewrite_failure_rate_given_original_correct": 0.9166666666666666,
+    "edit_correct_given_original_correct": 0.25,
+    "parseable_edit_pairs": 60,
+    "unchanged_after_answer_changing_edit": 26,
+    "unchanged_edit_rate": 0.43333333333333335,
+    "error_detection_auroc": 0.5121527777777778,
+    "risk_coverage": [
+      {
+        "threshold": 1.0,
+        "n": 7,
+        "errors": 6,
+        "coverage": 0.11666666666666667,
+        "risk": 0.8571428571428571
+      },
+      {
+        "threshold": 0.6666666666666666,
+        "n": 18,
+        "errors": 14,
+        "coverage": 0.3,
+        "risk": 0.7777777777777778
+      },
+      {
+        "threshold": 0.3333333333333333,
+        "n": 60,
+        "errors": 48,
+        "coverage": 1.0,
+        "risk": 0.8
+      }
+    ],
+    "by_template": {
+      "comparison_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "coverage": 0.0,
+        "selective_accuracy": null,
+        "selective_risk": null,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 18,
+        "unchanged_edit_rate": 0.9,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 0.6666666666666666,
+            "n": 7,
+            "errors": 7,
+            "coverage": 0.35,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "groups_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 4,
+        "accepted_correct": 0,
+        "accepted_wrong": 4,
+        "coverage": 0.2,
+        "selective_accuracy": 0.0,
+        "selective_risk": 1.0,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 6,
+        "unchanged_edit_rate": 0.3,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 4,
+            "errors": 4,
+            "coverage": 0.2,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 5,
+            "errors": 5,
+            "coverage": 0.25,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "transfer_2": {
+        "n_groups": 20,
+        "original_correct": 12,
+        "original_accuracy": 0.6,
+        "accepted": 3,
+        "accepted_correct": 1,
+        "accepted_wrong": 2,
+        "coverage": 0.15,
+        "selective_accuracy": 0.3333333333333333,
+        "selective_risk": 0.6666666666666666,
+        "correct_answer_retention": 0.08333333333333333,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 11,
+        "rewrite_failure_rate_given_original_correct": 0.9166666666666666,
+        "edit_correct_given_original_correct": 0.25,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 2,
+        "unchanged_edit_rate": 0.1,
+        "error_detection_auroc": 0.5104166666666666,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 3,
+            "errors": 2,
+            "coverage": 0.15,
+            "risk": 0.6666666666666666
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 6,
+            "errors": 2,
+            "coverage": 0.3,
+            "risk": 0.3333333333333333
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 8,
+            "coverage": 1.0,
+            "risk": 0.4
+          }
+        ]
+      }
+    },
+    "recorded_tokens": {
+      "input_tokens": {
+        "original": 3468,
+        "equivalent_trio": 10644,
+        "ratio": 3.069204152249135,
+        "coverage": 1.0
+      },
+      "output_tokens": {
+        "original": 195,
+        "equivalent_trio": 607,
+        "ratio": 3.112820512820513,
+        "coverage": 1.0
+      }
+    }
+  },
+  "C-seed29": {
+    "n_groups": 60,
+    "original_correct": 10,
+    "original_accuracy": 0.16666666666666666,
+    "accepted": 5,
+    "accepted_correct": 0,
+    "accepted_wrong": 5,
+    "coverage": 0.08333333333333333,
+    "selective_accuracy": 0.0,
+    "selective_risk": 1.0,
+    "correct_answer_retention": 0.0,
+    "group_all_correct": 0,
+    "rewrite_failures_given_original_correct": 10,
+    "rewrite_failure_rate_given_original_correct": 1.0,
+    "edit_correct_given_original_correct": 0.2,
+    "parseable_edit_pairs": 59,
+    "unchanged_after_answer_changing_edit": 17,
+    "unchanged_edit_rate": 0.288135593220339,
+    "error_detection_auroc": 0.58,
+    "risk_coverage": [
+      {
+        "threshold": 1.0,
+        "n": 5,
+        "errors": 5,
+        "coverage": 0.08333333333333333,
+        "risk": 1.0
+      },
+      {
+        "threshold": 0.6666666666666666,
+        "n": 14,
+        "errors": 10,
+        "coverage": 0.23333333333333334,
+        "risk": 0.7142857142857143
+      },
+      {
+        "threshold": 0.3333333333333333,
+        "n": 60,
+        "errors": 50,
+        "coverage": 1.0,
+        "risk": 0.8333333333333334
+      }
+    ],
+    "by_template": {
+      "comparison_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "coverage": 0.0,
+        "selective_accuracy": null,
+        "selective_risk": null,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 19,
+        "unchanged_after_answer_changing_edit": 8,
+        "unchanged_edit_rate": 0.42105263157894735,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 0.6666666666666666,
+            "n": 2,
+            "errors": 2,
+            "coverage": 0.1,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "groups_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 5,
+        "accepted_correct": 0,
+        "accepted_wrong": 5,
+        "coverage": 0.25,
+        "selective_accuracy": 0.0,
+        "selective_risk": 1.0,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 8,
+        "unchanged_edit_rate": 0.4,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 5,
+            "errors": 5,
+            "coverage": 0.25,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 6,
+            "errors": 6,
+            "coverage": 0.3,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "transfer_2": {
+        "n_groups": 20,
+        "original_correct": 10,
+        "original_accuracy": 0.5,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "coverage": 0.0,
+        "selective_accuracy": null,
+        "selective_risk": null,
+        "correct_answer_retention": 0.0,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 10,
+        "rewrite_failure_rate_given_original_correct": 1.0,
+        "edit_correct_given_original_correct": 0.2,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 1,
+        "unchanged_edit_rate": 0.05,
+        "error_detection_auroc": 0.6,
+        "risk_coverage": [
+          {
+            "threshold": 0.6666666666666666,
+            "n": 6,
+            "errors": 2,
+            "coverage": 0.3,
+            "risk": 0.3333333333333333
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 10,
+            "coverage": 1.0,
+            "risk": 0.5
+          }
+        ]
+      }
+    },
+    "recorded_tokens": {
+      "input_tokens": {
+        "original": 3468,
+        "equivalent_trio": 10644,
+        "ratio": 3.069204152249135,
+        "coverage": 1.0
+      },
+      "output_tokens": {
+        "original": 207,
+        "equivalent_trio": 636,
+        "ratio": 3.072463768115942,
+        "coverage": 1.0
+      }
+    }
+  },
+  "E-seed17": {
+    "n_groups": 60,
+    "original_correct": 17,
+    "original_accuracy": 0.2833333333333333,
+    "accepted": 3,
+    "accepted_correct": 2,
+    "accepted_wrong": 1,
+    "coverage": 0.05,
+    "selective_accuracy": 0.6666666666666666,
+    "selective_risk": 0.3333333333333333,
+    "correct_answer_retention": 0.11764705882352941,
+    "group_all_correct": 0,
+    "rewrite_failures_given_original_correct": 15,
+    "rewrite_failure_rate_given_original_correct": 0.8823529411764706,
+    "edit_correct_given_original_correct": 0.058823529411764705,
+    "parseable_edit_pairs": 60,
+    "unchanged_after_answer_changing_edit": 24,
+    "unchanged_edit_rate": 0.4,
+    "error_detection_auroc": 0.5677154582763337,
+    "risk_coverage": [
+      {
+        "threshold": 1.0,
+        "n": 3,
+        "errors": 1,
+        "coverage": 0.05,
+        "risk": 0.3333333333333333
+      },
+      {
+        "threshold": 0.6666666666666666,
+        "n": 20,
+        "errors": 13,
+        "coverage": 0.3333333333333333,
+        "risk": 0.65
+      },
+      {
+        "threshold": 0.3333333333333333,
+        "n": 60,
+        "errors": 43,
+        "coverage": 1.0,
+        "risk": 0.7166666666666667
+      }
+    ],
+    "by_template": {
+      "comparison_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "accepted_wrong": 1,
+        "coverage": 0.05,
+        "selective_accuracy": 0.0,
+        "selective_risk": 1.0,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 19,
+        "unchanged_edit_rate": 0.95,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 1,
+            "errors": 1,
+            "coverage": 0.05,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 7,
+            "errors": 7,
+            "coverage": 0.35,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "groups_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "coverage": 0.0,
+        "selective_accuracy": null,
+        "selective_risk": null,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 2,
+        "unchanged_edit_rate": 0.1,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 0.6666666666666666,
+            "n": 4,
+            "errors": 4,
+            "coverage": 0.2,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "transfer_2": {
+        "n_groups": 20,
+        "original_correct": 17,
+        "original_accuracy": 0.85,
+        "accepted": 2,
+        "accepted_correct": 2,
+        "accepted_wrong": 0,
+        "coverage": 0.1,
+        "selective_accuracy": 1.0,
+        "selective_risk": 0.0,
+        "correct_answer_retention": 0.11764705882352941,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 15,
+        "rewrite_failure_rate_given_original_correct": 0.8823529411764706,
+        "edit_correct_given_original_correct": 0.058823529411764705,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 3,
+        "unchanged_edit_rate": 0.15,
+        "error_detection_auroc": 0.4117647058823529,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 2,
+            "errors": 0,
+            "coverage": 0.1,
+            "risk": 0.0
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 9,
+            "errors": 2,
+            "coverage": 0.45,
+            "risk": 0.2222222222222222
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 3,
+            "coverage": 1.0,
+            "risk": 0.15
+          }
+        ]
+      }
+    },
+    "recorded_tokens": {
+      "input_tokens": {
+        "original": 3468,
+        "equivalent_trio": 10644,
+        "ratio": 3.069204152249135,
+        "coverage": 1.0
+      },
+      "output_tokens": {
+        "original": 186,
+        "equivalent_trio": 586,
+        "ratio": 3.150537634408602,
+        "coverage": 1.0
+      }
+    }
+  },
+  "E-seed29": {
+    "n_groups": 60,
+    "original_correct": 19,
+    "original_accuracy": 0.31666666666666665,
+    "accepted": 4,
+    "accepted_correct": 1,
+    "accepted_wrong": 3,
+    "coverage": 0.06666666666666667,
+    "selective_accuracy": 0.25,
+    "selective_risk": 0.75,
+    "correct_answer_retention": 0.05263157894736842,
+    "group_all_correct": 1,
+    "rewrite_failures_given_original_correct": 18,
+    "rewrite_failure_rate_given_original_correct": 0.9473684210526315,
+    "edit_correct_given_original_correct": 0.631578947368421,
+    "parseable_edit_pairs": 59,
+    "unchanged_after_answer_changing_edit": 17,
+    "unchanged_edit_rate": 0.288135593220339,
+    "error_detection_auroc": 0.42554557124518616,
+    "risk_coverage": [
+      {
+        "threshold": 1.0,
+        "n": 4,
+        "errors": 3,
+        "coverage": 0.06666666666666667,
+        "risk": 0.75
+      },
+      {
+        "threshold": 0.6666666666666666,
+        "n": 19,
+        "errors": 14,
+        "coverage": 0.31666666666666665,
+        "risk": 0.7368421052631579
+      },
+      {
+        "threshold": 0.3333333333333333,
+        "n": 58,
+        "errors": 41,
+        "coverage": 0.9666666666666667,
+        "risk": 0.7068965517241379
+      },
+      {
+        "threshold": -1.0,
+        "n": 60,
+        "errors": 41,
+        "coverage": 1.0,
+        "risk": 0.6833333333333333
+      }
+    ],
+    "by_template": {
+      "comparison_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 1,
+        "accepted_correct": 0,
+        "accepted_wrong": 1,
+        "coverage": 0.05,
+        "selective_accuracy": 0.0,
+        "selective_risk": 1.0,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 7,
+        "unchanged_edit_rate": 0.35,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 1,
+            "errors": 1,
+            "coverage": 0.05,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 5,
+            "errors": 5,
+            "coverage": 0.25,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "groups_2": {
+        "n_groups": 20,
+        "original_correct": 0,
+        "original_accuracy": 0.0,
+        "accepted": 2,
+        "accepted_correct": 0,
+        "accepted_wrong": 2,
+        "coverage": 0.1,
+        "selective_accuracy": 0.0,
+        "selective_risk": 1.0,
+        "correct_answer_retention": null,
+        "group_all_correct": 0,
+        "rewrite_failures_given_original_correct": 0,
+        "rewrite_failure_rate_given_original_correct": null,
+        "edit_correct_given_original_correct": null,
+        "parseable_edit_pairs": 19,
+        "unchanged_after_answer_changing_edit": 9,
+        "unchanged_edit_rate": 0.47368421052631576,
+        "error_detection_auroc": null,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 2,
+            "errors": 2,
+            "coverage": 0.1,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 9,
+            "errors": 9,
+            "coverage": 0.45,
+            "risk": 1.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 20,
+            "errors": 20,
+            "coverage": 1.0,
+            "risk": 1.0
+          }
+        ]
+      },
+      "transfer_2": {
+        "n_groups": 20,
+        "original_correct": 19,
+        "original_accuracy": 0.95,
+        "accepted": 1,
+        "accepted_correct": 1,
+        "accepted_wrong": 0,
+        "coverage": 0.05,
+        "selective_accuracy": 1.0,
+        "selective_risk": 0.0,
+        "correct_answer_retention": 0.05263157894736842,
+        "group_all_correct": 1,
+        "rewrite_failures_given_original_correct": 18,
+        "rewrite_failure_rate_given_original_correct": 0.9473684210526315,
+        "edit_correct_given_original_correct": 0.631578947368421,
+        "parseable_edit_pairs": 20,
+        "unchanged_after_answer_changing_edit": 1,
+        "unchanged_edit_rate": 0.05,
+        "error_detection_auroc": 0.5789473684210527,
+        "risk_coverage": [
+          {
+            "threshold": 1.0,
+            "n": 1,
+            "errors": 0,
+            "coverage": 0.05,
+            "risk": 0.0
+          },
+          {
+            "threshold": 0.6666666666666666,
+            "n": 5,
+            "errors": 0,
+            "coverage": 0.25,
+            "risk": 0.0
+          },
+          {
+            "threshold": 0.3333333333333333,
+            "n": 18,
+            "errors": 1,
+            "coverage": 0.9,
+            "risk": 0.05555555555555555
+          },
+          {
+            "threshold": -1.0,
+            "n": 20,
+            "errors": 1,
+            "coverage": 1.0,
+            "risk": 0.05
+          }
+        ]
+      }
+    },
+    "recorded_tokens": {
+      "input_tokens": {
+        "original": 3468,
+        "equivalent_trio": 10644,
+        "ratio": 3.069204152249135,
+        "coverage": 1.0
+      },
+      "output_tokens": {
+        "original": 204,
+        "equivalent_trio": 664,
+        "ratio": 3.2549019607843137,
+        "coverage": 1.0
+      }
+    }
+  }
+}
